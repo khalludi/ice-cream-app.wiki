@@ -1,13 +1,7 @@
 Welcome to the ice-cream-app wiki!
 
-A few pages that I need to create.
+The mobile app is a project to explore and learn about the SQL database. Along the way, we plan to build a fully functioning Flutter app that allows users to perform CRUD operations on reviews of a number of ice creams. The SQL Database is being run on a Google Cloud SQL instance, and the backend will be serverless. Our Flutter app will use REST queries to hit Google's API Gateway. The Gateway will route the request to the appropriate Google Cloud Run function (think AWS Lambda function), interact with the SQL instance, and return the result back to the mobile app. If time allows, we may add a Google Sign-in and Apple Sign-in feature for users to verify their profile before posting reviews.
 
-One page needs to show the UI Mockup, the paper and pencil drawings for now but later the Sketch versions.
-
-Another page should define the API contract between the mobile app and the backend Google Functions.
-
-Another page should describe the dataset and any funky things that were added.
-
-Another page needs to define findings and reasons for choice on the signup/login portion.
+Check out the UI Mockup to see the UI Design made using Invision Studio. Also, the API Contract defines the API we will use to communicate between the mobile and backend.
 
 Project due April 30th.
